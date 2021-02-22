@@ -9,3 +9,5 @@ Yayghanda hasil bolghan höjjet qisquchini USB gha köchürüp, USB da turghuzup
 ### Tehrir köznikidiki xetlerning chong-kichiklikini téz özgertish:
   ```<Ctrl>``` kunupkisini bésip turup, chashqinek(mouse) ning ghaltikini chörgiletse bolidu.
 
+Yéngi tehrir közniki échish:
+Yéngi tehrir közniki échish üchün, qoral baldaqning eng sol teripidiki sinbelgini yaki Höjjet --> Yéngi Höjjet ni chekse bolidu. Téximu téz köznek échish üchün ```<Ctl> + <N>``` ni chekse yaki Höjjet ismi körünüp turghan baldaqtiki eng axirqi baldaqning ong teripidiki boshluqni qosh cheksimu bolidu.

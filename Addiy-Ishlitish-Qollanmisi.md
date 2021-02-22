@@ -4,9 +4,7 @@ din UyghurEditPP.zip(yaki UyghurditPP32.zip) ni chüshürüp, yéyipla, uning ic
 Yayghanda hasil bolghan höjjet qisquchini USB gha köchürüp, USB da turghuzup ijra qilishqimu bolidu.
 
 ### Asasiy köznektiki rayonlar:
-<p>
-  <img src="../screenshot/uey.png"/>
-</p>
+![](https://github.com/gheyret/UyghurEditPP/blob/main/screenshot/koznek.png)
 
 ### Yéziqlarni aylandurush usuli:
   Qoral baldaqtiki "ئاي" ni chekse Uyghur Ereb yéziqigha, "Ay" chekse Uyghur latin yéziqigha, "Ай" chekse Uyghur Slawyan yéziqigha aylandurup yéngi bir köznekte netijini körsitidu. Eger melum da’ire tallan’ghan bolsa shu yernila öz jayida aylanduridu.

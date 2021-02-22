@@ -5,7 +5,7 @@ Yayghanda hasil bolghan höjjet qisquchini USB gha köchürüp, USB da turghuzup
 
 ### Asasiy köznektiki rayonlar:
 <p>
-  <img src="../../screenshot/uey.png"/>
+  <img src="../screenshot/uey.png"/>
 </p>
 
 ### Yéziqlarni aylandurush usuli:

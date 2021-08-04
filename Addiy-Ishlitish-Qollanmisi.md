@@ -1,6 +1,6 @@
 ### Chüshürüsh:
-https://drive.google.com/drive/folders/0B3OaZ1ZVPcTXVzJ0VnFWeUhGNFE 
-din UyghurEditPP.zip(yaki UyghurditPP32.zip) ni chüshürüp, yéyipla, uning ichidiki UyghurEditPP.exe ni ijra qilsa bolidu. 
+https://github.com/gheyret/UyghurEditPP/releases 
+din eng yéngi UyghurEditPP.zip(yaki UyghurditPP32.zip) ni chüshürüp, yéyipla, uning ichidiki UyghurEditPP.exe ni ijra qilsa bolidu. 
 Yayghanda hasil bolghan höjjet qisquchini USB gha köchürüp, USB da turghuzup ijra qilishqimu bolidu.
 
 ### Asasiy köznektiki rayonlar:
